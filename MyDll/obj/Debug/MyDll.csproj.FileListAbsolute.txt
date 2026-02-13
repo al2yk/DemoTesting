@@ -1,0 +1,6 @@
+D:\Coding\ZachetTestirovanie\MyApp\MyDll\bin\Debug\MyDll.dll
+D:\Coding\ZachetTestirovanie\MyApp\MyDll\bin\Debug\MyDll.pdb
+D:\Coding\ZachetTestirovanie\MyApp\MyDll\obj\Debug\MyDll.csproj.AssemblyReference.cache
+D:\Coding\ZachetTestirovanie\MyApp\MyDll\obj\Debug\MyDll.csproj.CoreCompileInputs.cache
+D:\Coding\ZachetTestirovanie\MyApp\MyDll\obj\Debug\MyDll.dll
+D:\Coding\ZachetTestirovanie\MyApp\MyDll\obj\Debug\MyDll.pdb

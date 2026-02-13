@@ -1,0 +1,10 @@
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\bin\Debug\MyApp.exe.config
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\bin\Debug\MyApp.exe
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\bin\Debug\MyApp.pdb
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\obj\Debug\MyApp.csproj.AssemblyReference.cache
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\obj\Debug\MyApp.csproj.CoreCompileInputs.cache
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\obj\Debug\MyApp.exe
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\obj\Debug\MyApp.pdb
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\obj\Debug\MyApp.csproj.Up2Date
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\bin\Debug\WSUniversalLib.dll
+D:\Coding\ZachetTestirovanie\MyApp\MyApp\bin\Debug\WSUniversalLib.pdb
